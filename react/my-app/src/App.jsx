@@ -7,14 +7,19 @@ import Header from "./components/Header";
 export default function App() {
   const Products = lazy(() => import("./Pages/Products"));
   const Contact= lazy(() => import("./Pages/Contact"));
+    let user = {
+      name : "Rudra",
+      password : "123"
+    }
   return (
+  
     <div>
       <Header />
       <Suspense fallback="Loading....">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/contact" element={<Contact user = {user} />} />
           <Route path="/products" element={<Products />} />
           <Route path="*" element={<ErrorPage/>}/>
         </Routes>

@@ -40,19 +40,38 @@ controlled component
   - a  form element which value  is conttrolled by react state
   - we use state variable for updating form value 
 
+# high order components
+- these are the components which takes another component as input and  returns a new component with more features
 
+
+
+# useMemo 
+ - a React hook that remmbers the result of a heavy calculation between re renders 
+
+ const val = useMemo(fn,[dependency])
 
 Props driling 
--  it occurs when you props are passed through multiple layers of component unneccessarily to reach a nested component
+-  it occurs when your  props are passed through multiple layers of component unneccessarily to reach a nested component
+
+App.jsx -> About.jsx -> Hero.jsx -> Card.jsx -> showDetail.jsx 
+
+App.jsx ->( Context API )-> showDetails.jsx
+
 
 soln -
   - Context API
   - State Management lib(Redux)
-  
 
 
 
+2 - useRef , Context API , Axios
 
-- Accordian 
-- Header navigation
-- Product Page
+Redux is different from React 
+
+
+
+tasks
+- pagination
+- HOC
+- useMemo practice
+- Context Api Practice
