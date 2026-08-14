@@ -453,7 +453,7 @@ import RandomNumberGenerator from './components/RandomNumberGenerator'
 import Pagination from './machineCoding/Pagination'
 import Github from './machineCoding/Github'
 import UseEffectDemo from './components/UseEffectDemo'
-
+import OTP from "./machineCoding/OTP"
 export default function() {
   return (
     <div>
@@ -467,7 +467,8 @@ export default function() {
       {/* <RandomNumberGenerator/> */}
       {/* <Pagination/> */}
       {/* <Github/> */}
-      <UseEffectDemo/>
+      {/* <UseEffectDemo/> */}
+      <OTP/>
     </div>
   )
 }

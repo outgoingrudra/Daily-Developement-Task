@@ -20,10 +20,19 @@ export default function Products() {
           }
           fetchData()
   },[])
+  function handlePrev() {
+    if(pageNo==1) return 
+      setPageNo(pageNo-1)
+  }
+   function handleNext() {
+    if(pageNo ==PAGES ) return 
+       setPageNo(pageNo+1)
+  }
   return (
     <div>
         <h1>Products</h1>
         <center><div className="">
+          <button className="pageNo" onClick={()=> handlePrev()}>Prev</button>
              {
              data.length != 0 &&  arr.map((ele,idx)=><button 
               key={idx} 
@@ -31,6 +40,7 @@ export default function Products() {
               onClick={()=> setPageNo(idx+1)}
               >{idx+1}</button>)
              }
+             <button className="pageNo" onClick={()=> handleNext()}>Next</button>
         </div></center>
         <center> <div className="show">
           {
