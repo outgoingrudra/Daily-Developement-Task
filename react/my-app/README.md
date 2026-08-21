@@ -75,3 +75,48 @@ tasks
 - HOC
 - useMemo practice
 - Context Api Practice
+
+
+
+
+# useRef 
+--------
+  - useRef  persists a value accross re-renders
+  - const ref = useRef(initial value )
+
+  for access -              ref.current 
+  for update   -      ref.current =  new value 
+
+# API for products
+  - https://dummyjson.com/products/search?q=
+
+# Debouncing 
+  - Debouncing is a technique that delays a function’s execution until the user stops triggering an event for a specified amount of time.
+
+
+
+# axios 
+  - alternative for fetch func
+
+  -  npm i axios
+
+  - const response = await axios.get(
+      "https://jsonplaceholder.typicode.com/users"
+    );
+
+
+# why axios better
+  - automatic json parsing
+  - easy config
+  -Axios automatically rejects for HTTP errors like 404 and 500
+  -
+
+
+# useState vs UseRef
+ - whenever state variable changes it triggers a re-render 
+ - whenever useRef variable changes it doesnt trigger a re-render
+
+ - useRef persist values accross re-render
+
+ -useState is associated with the variables which are used in Ui showcase 
+ - useRef is associated with the variables which are not used in UI showcase

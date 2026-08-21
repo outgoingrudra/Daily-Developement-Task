@@ -4,6 +4,7 @@ import Home from "./Pages/Home";
 import About from "./Pages/About";
 import ErrorPage from "./Pages/ErrorPage"
 import Header from "./components/Header";
+import Search from "./Pages/Search";
 export default function App() {
   const Products = lazy(() => import("./Pages/Products"));
   const Contact= lazy(() => import("./Pages/Contact"));
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact user = {user} />} />
           <Route path="/products" element={<Products />} />
+          <Route path="/search" element={<Search />} />
           <Route path="*" element={<ErrorPage/>}/>
         </Routes>
       </Suspense>

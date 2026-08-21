@@ -9,12 +9,13 @@ export default function Header() {
           { path : "/about" , name : "About"},
           { path : "/contact" , name : "Contact"},
           { path : "/products" , name : "Products"},
+          { path : "/search" , name : "Search"},
        ]
   return (
     <div>
         <header>
              {
-              arr.map((ele)=> <Link to={ele.path} className={location.pathname ==ele.path ? "active-head" : ""}>{ele.name}</Link>)
+              arr.map((ele , idx )=> <Link key={idx} to={ele.path} className={location.pathname ==ele.path ? "active-head" : ""}>{ele.name}</Link>)
              }
         </header>
     </div>
