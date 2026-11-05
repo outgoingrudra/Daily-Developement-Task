@@ -28,11 +28,16 @@ export default function StarRatings() {
   );
 }
 
-// CSS
+// class 
 // .star {
 //   height: 50px;
 //   margin-right: 2px;
 // }
 // .star:hover {
 //   color: #000;
+// }
+//  {
+//   constructor(parameters) {
+    
+//   }
 // }
