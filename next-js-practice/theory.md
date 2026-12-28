@@ -57,3 +57,13 @@ like
 
 
  whatever route u need u will go and create a folder in src/app folder of that name and add a file page.jsx
+
+
+
+
+
+ useRouter from next/navigation
+
+ router.push(path) -> navigate to that path
+ router.replace(path) -> navigate to that path without adding to history
+ 
